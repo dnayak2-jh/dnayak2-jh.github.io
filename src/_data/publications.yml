@@ -2,6 +2,13 @@
 # url is optional. Your own name is bolded automatically (see short_name in site.yml).
 
 - year: 2026
+  title: "Temporal extrapolation of elastic seismic wave propagation in layered media using neural operators"
+  authors: D. Nayak*, Y. Pu*, K. Mohammadi, S. Goswami
+  venue: arXiv preprint
+  detail: "arXiv:2611.25130 (*joint first authors)"
+  url: https://arxiv.org/abs/2611.25130
+
+- year: 2026
   title: "TI-DeepONet: Learnable time integration for stable long-term extrapolation"
   authors: D. Nayak, S. Goswami
   venue: Computer Methods in Applied Mechanics and Engineering
